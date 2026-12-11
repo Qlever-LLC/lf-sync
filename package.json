@@ -123,6 +123,7 @@
     "underscore": "^1.13.8",
     "undici@npm:^8.3.0": "8.12.2",
     "uuid": "^11.1.1",
+    "ws": "^8.23.0",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
     "@azure/msal-node": "7.1.0"
   },
